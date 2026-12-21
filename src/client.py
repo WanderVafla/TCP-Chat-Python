@@ -3,7 +3,7 @@ import threading
 
 from rich.console import Console
 
-console = Console()
+from config import CLIENT_HOST, PORT
 
 console = Console()
 
@@ -28,7 +28,7 @@ def handle_connection_thread(ip: str, port: int):
 
 def main():
     thread: threading.Thread = threading.Thread(
-        target=handle_connection_thread, args=("localhost", 8080)
+        target=handle_connection_thread, args=(CLIENT_HOST, PORT)
     )
     thread.start()
 
