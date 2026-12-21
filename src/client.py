@@ -5,7 +5,7 @@ from rich.console import Console
 
 console = Console()
 
-# TODO: if server ne rependre pas = exception!
+console = Console()
 
 
 def handle_connection_thread(ip: str, port: int):
